@@ -40,3 +40,7 @@ collection of command and options
     rerun stubbs:add-option --module tool --command weather
     rerun stubbs:add-option --module tool --command weather --city chandler
 
+## documenting
+
+    rerun stubbs:docs --module tool
+    nroff -man /home/vagrant/rerun/modules/tool/docs/tool.1 | less
