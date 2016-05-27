@@ -20,18 +20,23 @@ supports.
 collection of command and options
 
 **add module**
-`rerun stubbs:add-module --module --tools--description "collection of useful tools"`
+
+    rerun stubbs:add-module --module --tools--description "collection of useful tools"
 
 **add command**
-`rerun stubbs:add-command --module tools --command weather --description "gets weather forecast"`
+
+    rerun stubbs:add-command --module tools --command weather --description "gets weather forecast"
 
 **edit command**
-`rerun stubbs:edit --module tools --command weather`
+
+    rerun stubbs:edit --module tools --command weather
 
 **add option**
-`rerun stubbs:add-option --module tool --command weather `
+
+    rerun stubbs:add-option --module tool --command weather
 
 **run commands in module**
-`rerun stubbs:add-option --module tool --command weather`
-`rerun stubbs:add-option --module tool --command weather --city chandler`
+
+    rerun stubbs:add-option --module tool --command weather
+    rerun stubbs:add-option --module tool --command weather --city chandler
 
