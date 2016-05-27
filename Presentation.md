@@ -48,4 +48,7 @@ collection of command and options
 ## packaging
     rerun stubbs:archive --modules 'tools'
     rerun stubbs:archive --modules 'tools' --format deb
-    dpkg -c rerun-tool_1.3.0-1_all.deb 
+    dpkg -c rerun-tool_1.3.0-1_all.deb
+
+## project wiki
+[rerun wiki](https://github.com/rerun/rerun/wiki)
