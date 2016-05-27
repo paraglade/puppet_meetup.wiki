@@ -44,3 +44,8 @@ collection of command and options
 
     rerun stubbs:docs --module tool
     nroff -man /home/vagrant/rerun/modules/tool/docs/tool.1 | less
+
+## packaging
+    rerun stubbs:archive --modules 'tools'
+    rerun stubbs:archive --modules 'tools' --format deb
+    dpkg -c rerun-tool_1.3.0-1_all.deb 
